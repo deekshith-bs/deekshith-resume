@@ -1,0 +1,137 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #eaf0f6;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    color: #183153;
+    margin-bottom: 25px;
+}
+
+.container {
+    display: flex;
+    gap: 25px;
+    max-width: 1200px;
+    margin: auto;
+    align-items: flex-start;
+}
+
+.form-section,
+.preview-section {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    width: 50%;
+    box-shadow: 0 3px 10px #0002;
+}
+
+h2 {
+    color: #24527a;
+    margin-bottom: 20px;
+}
+
+h3 {
+    color: #24527a;
+    margin: 15px 0 8px;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+textarea {
+    height: 75px;
+    resize: vertical;
+}
+
+button {
+    background: #24527a;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+button:hover {
+    background: #142f4c;
+}
+
+#resume {
+    background: white;
+    padding: 25px;
+    border: 1px solid #ddd;
+    min-height: 500px;
+}
+
+#resume h1 {
+    color: #24527a;
+    margin-bottom: 10px;
+}
+
+#resume h3 {
+    border-bottom: 2px solid #24527a;
+    padding-bottom: 5px;
+}
+
+#resume p {
+    margin: 10px 0;
+    line-height: 1.6;
+    white-space: pre-wrap;
+}
+
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+    }
+
+    .form-section,
+    .preview-section {
+        width: 100%;
+    }
+}
+
+@media print {
+    body {
+        background: white;
+        padding: 0;
+    }
+
+    body > h1,
+    .form-section,
+    .preview-section > h2,
+    .preview-section > button {
+        display: none;
+    }
+
+    .container {
+        display: block;
+        width: 100%;
+    }
+
+    .preview-section {
+        width: 100%;
+        padding: 0;
+        box-shadow: none;
+    }
+
+    #resume {
+        border: none;
+    }
+}
