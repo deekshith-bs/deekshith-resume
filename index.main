@@ -1,0 +1,76 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume Builder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Professional Resume Builder</h1>
+
+    <div class="container">
+
+        <div class="form-section">
+            <h2>Enter Your Details</h2>
+
+            <input type="text" id="name" placeholder="Full Name">
+            <input type="email" id="email" placeholder="Email">
+            <input type="text" id="phone" placeholder="Phone Number">
+            <input type="text" id="address" placeholder="Address">
+
+            <h3>Career Objective</h3>
+            <textarea id="objective" placeholder="Write your career objective"></textarea>
+
+            <h3>Education</h3>
+            <textarea id="education" placeholder="Enter your education details"></textarea>
+
+            <h3>Skills</h3>
+            <textarea id="skills" placeholder="Enter your skills"></textarea>
+
+            <h3>Projects</h3>
+            <textarea id="projects" placeholder="Enter your projects"></textarea>
+
+            <h3>Experience</h3>
+            <textarea id="experience" placeholder="Enter your experience"></textarea>
+
+            <button onclick="generateResume()">Generate Resume</button>
+        </div>
+
+        <div class="preview-section">
+            <h2>Resume Preview</h2>
+
+            <div id="resume">
+                <h1 id="r-name">Your Name</h1>
+
+                <p id="r-contact">Email | Phone | Address</p>
+
+                <hr>
+
+                <h3>Career Objective</h3>
+                <p id="r-objective">Your objective will appear here.</p>
+
+                <h3>Education</h3>
+                <p id="r-education">Your education will appear here.</p>
+
+                <h3>Skills</h3>
+                <p id="r-skills">Your skills will appear here.</p>
+
+                <h3>Projects</h3>
+                <p id="r-projects">Your projects will appear here.</p>
+
+                <h3>Experience</h3>
+                <p id="r-experience">Your experience will appear here.</p>
+            </div>
+
+            <button onclick="window.print()">Download / Print Resume</button>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
